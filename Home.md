@@ -10,7 +10,7 @@
   - 非线性优化
 - AI系统
   - 基于规则
-    - 专家系统
+    - [专家系统](https://github.com/20170517Dublin/NLP_NOTES/wiki/%E4%B8%93%E5%AE%B6%E7%B3%BB%E7%BB%9F)
   - 基于概率
     - 机器学习
       - 回归
