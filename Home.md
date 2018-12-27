@@ -1,6 +1,6 @@
 # Natural Language Processing
 
-- 指导思想
+- [思路](https://github.com/20170517Dublin/NLP_NOTES/wiki/%E7%AE%97%E6%B3%95%E6%80%9D%E7%BB%B4)
 
 - 算法
   - 动态规划
